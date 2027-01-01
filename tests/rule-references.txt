@@ -3890,3 +3890,17 @@ https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedu
 https://learn.microsoft.com/en-us/entra/architecture/security-operations-privileged-accounts
 https://github.com/FalconForceTeam/SOAPHound
 https://web.archive.org/web/20220614030603/http://www.powertheshell.com/ntfsstreams/
+https://ss64.com/mac/chflags.html
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wbadmin-start-recovery
+https://www.loobins.io/binaries/launchctl/
+https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-rprn/4464eaf0-f34f-40d5-b970-736437a21913
+https://intezer.com/blog/research/how-we-escaped-docker-in-azure-functions/
+https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4771
+https://learn.microsoft.com/en-us/powershell/module/dnsclient/add-dnsclientnrptrule?view=windowsserver2022-ps
+https://goodworkaround.com/2022/02/15/digging-into-azure-ad-certificate-based-authentication/
+https://docs.aws.amazon.com/AWSEC2/latest/APIReference/API_ImportKeyPair.html
+https://blog.talosintelligence.com/uat-5647-romcom/
+https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository
+https://twitter.com/Max_Mal_/status/1775222576639291859
+https://web.archive.org/web/20230329170326/https://blog.menasec.net/2019/02/threat-hunting-21-procdump-or-taskmgr.html
+https://web.archive.org/web/20230420013146/http://security-research.dyndns.org/pub/slides/FIRST2017/FIRST-2017_Tom-Ueltschi_Sysmon_FINAL_notes.pdf
